@@ -1,6 +1,6 @@
 <a href="https://benjaminassurance.xyz"><img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&color=BC8CFF&vCenter=true&width=640&height=50&duration=3500&pause=900&lines=%24+whoami;Assurance+Benjamin;Software+engineer;Consistency%2C+not+speed" alt="$ whoami: Assurance Benjamin, software engineer"></a>
 
-```ts
+<!-- ```ts
 const assurance = {
   role: "Software Engineer",
   location: "Lagos, Nigeria",
@@ -9,7 +9,7 @@ const assurance = {
   openTo: ["full-time roles", "freelance", "collaboration"],
   motto: "Consistency, not speed",
 };
-```
+``` -->
 
 ### `$ ls ./apps`
 
