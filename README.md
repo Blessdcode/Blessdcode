@@ -1,10 +1,10 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Blessedcode.Blessedcode&left_color=%2330363d&right_color=%238957e5" alt="Profile visitors">
 
-<a href="https://benjaminassurance.xyz"><img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&color=BC8CFF&vCenter=true&width=640&height=50&duration=3500&pause=900&lines=%24+whoami;Assurance+Benjamin;Software+engineer;Consistency%2C+not+speed" alt="$ whoami: Assurance Benjamin, software engineer"></a>
+<a href="https://benjaminassurance.xyz"><img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&color=BC8CFF&vCenter=true&width=640&height=50&duration=3500&pause=900&lines=%24+whoami;Assurance+Benjamin;Software+engineer;Consistency%2C+not+speed" alt="$ whoami: Blessdcode, Fullstack engineer"></a>
 
 ```ts
 const assurance = {
-  role: "Software Engineer",
+  role: "FullStack Engineer",
   location: "Lagos, Nigeria",
   builds: ["web apps", "APIs", "dashboards", "online stores"],
   worksAcross: ["frontend", "backend", "databases", "auth", "payments"],
