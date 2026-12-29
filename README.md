@@ -1,6 +1,7 @@
+https://camo.githubusercontent.com/a374aebc36cc1b4449bbcec12b9b50d0999fbf72f4dc694392fa90044295b940/68747470733a2f2f76697369746f722d62616467652e6c616f62692e6963752f62616467653f706167655f69643d69616d6761746c696e672e69616d6761746c696e67
 <a href="https://benjaminassurance.xyz"><img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&color=BC8CFF&vCenter=true&width=640&height=50&duration=3500&pause=900&lines=%24+whoami;Assurance+Benjamin;Software+engineer;Consistency%2C+not+speed" alt="$ whoami: Assurance Benjamin, software engineer"></a>
 
-<!-- ```ts
+```ts
 const assurance = {
   role: "Software Engineer",
   location: "Lagos, Nigeria",
@@ -9,7 +10,7 @@ const assurance = {
   openTo: ["full-time roles", "freelance", "collaboration"],
   motto: "Consistency, not speed",
 };
-``` -->
+```
 
 ### `$ ls ./apps`
 
