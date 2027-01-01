@@ -1,6 +1,6 @@
 <img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=Blessedcode.Blessedcode&left_color=%2330363d&right_color=%238957e5" alt="Profile visitors">
 
-<a href="https://benjaminassurance.xyz"><img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&color=BC8CFF&vCenter=true&width=640&height=50&duration=3500&pause=900&lines=%24+whoami;Blessdcode;Fullstack+Engineer;Consistency%2C+not+speed" alt="$ whoami: Blessdcode, Fullstack engineer"></a>
+<a href="https://benjaminassurance.xyz"><img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=26&color=BC8CFF&vCenter=true&width=640&height=50&duration=3500&pause=900&lines=%24+whoami;Blessdcode;Fullstack+Engineer;Consistency%2C+not+speed" alt="$ whoami: Blessdcode, Fullstack Engineer"></a>
 
 ```ts
 const assurance = {
